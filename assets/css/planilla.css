@@ -1,0 +1,177 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+}
+
+.topbar {
+    background: #17365d;
+    color: #ffffff;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.topbar a {
+    color: #ffffff;
+    text-decoration: none;
+    background: #b91c1c;
+    padding: 7px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.contenedor {
+    width: 94%;
+    margin: 25px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.acciones-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.btn-agregar {
+    background: #1d639b;
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.leyenda {
+    font-size: 13px;
+}
+
+.leyenda span {
+    display: inline-block;
+    padding: 4px 8px;
+    border: 1px solid #999;
+    margin-left: 6px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th, td {
+    border: 1px solid #888;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background: #2f5597;
+    color: #ffffff;
+}
+
+/* Zonas de color según el examen */
+.zona-celeste {
+    background: #D9E1F2;
+}
+
+.zona-naranja {
+    background: #FCE4D6;
+}
+
+.zona-verde {
+    background: #E2EFDA;
+    font-weight: bold;
+}
+
+.btn-editar {
+    background: #f59e0b;
+    color: #000000;
+    border: none;
+    padding: 5px 9px;
+    border-radius: 3px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-borrar {
+    background: #dc2626;
+    color: #ffffff;
+    border: none;
+    padding: 5px 9px;
+    border-radius: 3px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+/* Modal sencillo */
+.modal-fondo {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-caja {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    width: 340px;
+}
+
+.modal-caja h3 {
+    margin-top: 0;
+    color: #17365d;
+}
+
+.modal-caja label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.modal-caja input, .modal-caja select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    box-sizing: border-box;
+}
+
+.modal-botones {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-guardar {
+    background: #1d639b;
+    color: #ffffff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-cerrar {
+    background: #6b7280;
+    color: #ffffff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}

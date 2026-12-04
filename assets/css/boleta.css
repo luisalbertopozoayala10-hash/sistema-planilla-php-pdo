@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+}
+
+.topbar {
+    background: #17365d;
+    color: #ffffff;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar h2 {
+    margin: 0;
+    font-size: 19px;
+}
+
+.topbar a {
+    color: #ffffff;
+    text-decoration: none;
+    background: #b91c1c;
+    padding: 7px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.boleta-box {
+    width: 650px;
+    max-width: 92%;
+    margin: 35px auto;
+    background: #ffffff;
+    border: 2px solid #17365d;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.boleta-titulo {
+    background: #1d639b;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+td {
+    border: 1px solid #888;
+    padding: 10px;
+}
+
+.etiqueta {
+    background: #D9E1F2;
+    font-weight: bold;
+    width: 24%;
+}
+
+.valor {
+    background: #ffffff;
+    width: 26%;
+}
+
+.calculo {
+    background: #FCE4D6;
+    font-weight: bold;
+}
+
+.neto-fila {
+    background: #E2EFDA;
+    font-weight: bold;
+    font-size: 15px;
+}
